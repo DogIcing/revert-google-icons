@@ -1,0 +1,39 @@
+{
+    "manifest_version": 3,
+    "name": "Revert Google Icons",
+    "version": "1.0.0",
+    "description": "Changes icons across google products to the pre \"AI-Era\" icons",
+    "permissions": [
+        "tabs",
+        "declarativeNetRequest",
+        "declarativeNetRequestWithHostAccess"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "build/background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "build/index.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "web_accessible_resources": [
+        {
+            "resources": [
+                "*.svg",
+                "*.png"
+            ],
+            "matches": [
+                "<all_urls>"
+            ]
+        }
+    ]
+}

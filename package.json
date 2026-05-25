@@ -1,0 +1,24 @@
+{
+    "name": "revert-google-icons",
+    "version": "1.0.0",
+    "description": "Changes icons across google products to the pre \"AI-Era\" icons",
+    "homepage": "https://github.com/dogicing/revert-google-icons#readme",
+    "bugs": {
+        "url": "https://github.com/dogicing/revert-google-icons/issues"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/dogicing/revert-google-icons.git"
+    },
+    "license": "MIT",
+    "author": "dogicing",
+    "main": "src/index.ts",
+    "scripts": {
+        "build": "npx esbuild index=src/index.ts src/background.ts --bundle --format=iife --loader:.svg=file --loader:.png=file --outdir=build"
+    },
+    "devDependencies": {
+        "@types/chrome": "^0.1.42",
+        "esbuild": "^0.28.0",
+        "typescript": "^6.0.3"
+    }
+}
